@@ -1,1 +1,1 @@
-Welcome to the bowtie wiki!
+Checkout the [gallery](https://github.com/jwkvam/bowtie/wiki/Gallery)!
