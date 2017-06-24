@@ -4,6 +4,8 @@ Please feel free to add a link here to your Bowtie app if you want to share it w
 
 ![bowtie-demo](https://user-images.githubusercontent.com/86304/27506026-8572472a-5864-11e7-91d9-8871f288d058.gif)
 * [Iris Anomalies](https://bowtie-iris.herokuapp.com) ([source](https://github.com/jwkvam/bowtie-iris-anomaly/blob/master/example.py)). Uses manifold algorithms to highlight potential anomalies in the Iris dataset.
+
+![bowtie-iris](https://user-images.githubusercontent.com/86304/27506054-569b0ab2-5865-11e7-8f93-dd1fce9fc14e.gif)
 * [Anonymous Chat](https://bowtie-chat.herokuapp.com) ([source](https://github.com/jwkvam/bowtie-chat)). Not data science focused but an attempt to show off expressiveness.
 * [Live Markdown Editor](https://bowtie-editor.herokuapp.com/) ([source](https://github.com/jwkvam/bowtie-markdown-editor)). A live markdown preview editor.
 
