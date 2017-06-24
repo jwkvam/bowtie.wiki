@@ -7,6 +7,8 @@ Please feel free to add a link here to your Bowtie app if you want to share it w
 
 ![bowtie-iris](https://user-images.githubusercontent.com/86304/27506054-569b0ab2-5865-11e7-8f93-dd1fce9fc14e.gif)
 * [Anonymous Chat](https://bowtie-chat.herokuapp.com) ([source](https://github.com/jwkvam/bowtie-chat)). Not data science focused but an attempt to show off expressiveness.
+
+![](https://user-images.githubusercontent.com/86304/27506114-79ee3cd6-5866-11e7-9fb2-aad6b9aef6c2.gif)
 * [Live Markdown Editor](https://bowtie-editor.herokuapp.com/) ([source](https://github.com/jwkvam/bowtie-markdown-editor)). A live markdown preview editor.
 
 ***
