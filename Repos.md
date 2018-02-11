@@ -1,1 +1,3 @@
-[Yelp Kaggle Dataset](https://github.com/jwkvam/kaggle-yelp-dataset)
+* [Yelp Kaggle Dataset](https://github.com/jwkvam/kaggle-yelp-dataset)
+* [Multiple Examples](https://github.com/jwkvam/bowtie-talk)
+* [Sicara Kickstarter](https://github.com/jwkvam/bowtie-sicara-kickstarter)
