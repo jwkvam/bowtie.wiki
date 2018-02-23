@@ -1,6 +1,7 @@
 # vim-gutentags
 
 .gutctags
+```
 --exclude=build
 --exclude=htmlcov
 --exclude=dist
@@ -9,3 +10,4 @@
 --exclude=*.egg-info
 --exclude=__pycache__
 --exclude=.mypy_cache
+```
